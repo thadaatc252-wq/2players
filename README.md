@@ -1,12 +1,11 @@
 # 2players
 game 2 Players
 
-boxing-game/
-│
+2player-game/
 ├── index.html
 ├── style.css
 ├── game.js
 └── images/
-    ├── boxer_blue.png
-    ├── boxer_red.png
-    └── punch.png
+    ├── player01.png
+    ├── player02.png
+    └── punch.png or อื่นๆ
